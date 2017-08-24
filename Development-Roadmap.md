@@ -18,7 +18,8 @@ This is very much in flux, not set in stone yet, and looking for comments! Pleas
 
 ## Future (Not yet scheduled)
 * Public-facing web interface overhaul, rework how we allow ticket submitters to log in and view status without accounts
-* Move to Bootstrap CSS v4.0
+* Move to Bootstrap CSS v4.0 once released
+* Move to Font Awesome 5 Free once released
 
 # Past Releases
 
