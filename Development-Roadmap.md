@@ -6,6 +6,7 @@ This is very much in flux, not set in stone yet, and looking for comments! Pleas
 ## 0.2
 * Updated Bootstrap CSS and jQuery interface, better theming
 * Improved unit testing (infrastructure work for easier future development)
+* Improved Python 3 support, particularly for email parsing of tickets/comments
 * South database migrations are deprecated
 * Requires Django 1.8+, Python 2.7 or 3.4+
 
