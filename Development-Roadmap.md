@@ -9,7 +9,7 @@ This is very much in flux, nothing set in stone yet, just ideas looking for comm
 * Improved unit testing (infrastructure work for easier future development)
 * Improved Python 3 support, particularly for email parsing of tickets/comments
 * South database migrations are deprecated
-* Requires Django 1.8+, Python 2.7 or 3.4+
+* Requires Django 1.11+, Python 2.7 or 3.4+
 
 ## 0.3
 * Require Django 1.11+, Python 2.7 or 3.4+, last release to support Python 2.7
