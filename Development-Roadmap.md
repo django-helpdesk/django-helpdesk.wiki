@@ -34,7 +34,7 @@ This is very much in flux, nothing set in stone yet, just ideas looking for comm
 * 0.2.0 - initial release - 2017-09-14
 * 0.2.1 - re-release of 0.2.0 that fixed missing files - 2017-09-14
 * 0.2.3 - get_mail fixes, zh_Hans translation - 2017-12-09
-* 0.2.4 - bugfix for zh_Hans templates
+* 0.2.4 - 2017-12-18
 
 ## 0.1.18 - last update end of 2016
 * The classic release, we released 0.1.18 to fix a few bugs and simple merge requests.
