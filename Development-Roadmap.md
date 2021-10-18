@@ -4,18 +4,9 @@ This is very much in flux, nothing set in stone yet, just ideas looking for comm
 
 # Upcoming Releases
 
-## 0.3
-* Require Django 3.x, Python 3.6+
-* Move to Bootstrap CSS v4
-* Move to Font Awesome 5 Free
-* Revisit Django deprecation warnings, fully address all deprecated issues from 1.8 -> 1.11 -> 2.2 LTS transition; according to the Django deprecation guide, allows code to run until after the next LTS, so 1.11 code works on 2.x too, but would require further porting for 3.x, etc.)
-* Message threading, revised UI (should we use CoreUI? http://coreui.io)
-* Merged tickets and improved bulk actions
-* Improved Django user permissions
-
 ## 0.4
-* Require Django 4.x, Python 3.7+
-* Port from Django 1.11.x -> 2.x to address deprecated features in 1.11 series
+* Require Django 4.x, Python 3.8+
+* Port from Django 3.x -> 4.x to address deprecated features in 3.x or earlier series
 * Generic views?
 * Should re-evaluate best practices when Django 4.0 is released, Django itself may change a bit in major version.
 
@@ -24,6 +15,17 @@ This is very much in flux, nothing set in stone yet, just ideas looking for comm
 * API using django-rest-framework or similar (internal django-helpdesk API was deprecated in 0.1.18, removed in 0.2)
 
 # Past Releases (Changelog)
+
+## 0.3
+* Require Django 3.x, Python 3.8+
+* Move to Bootstrap CSS v4
+* Move to Font Awesome 5 Free
+* Revisit Django deprecation warnings, fully address all deprecated issues from 1.8 -> 1.11 -> 2.2 LTS transition; according to the Django deprecation guide, allows code to run until after the next LTS, so 1.11 code works on 2.x too, but would require further porting for 3.x, etc.)
+* Message threading, revised UI
+* Merged tickets and improved bulk actions
+* Improved Django user permissions
+### Bugfix releases (incomplete list)
+* 0.3.0 - initial release - 2021-10-18
 
 ## 0.2
 * Updated Bootstrap CSS and jQuery interface, better theming
